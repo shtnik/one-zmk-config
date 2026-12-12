@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: ergonaut_one}
 layers:
   MAIN:
-  - {t: ']', h: Gui}
+  - ESCAPE
   - Q
   - W
   - E
@@ -13,7 +13,7 @@ layers:
   - O
   - P
   - '['
-  - {t: '`', h: Ctrl}
+  - ↹
   - A
   - S
   - D
@@ -24,8 +24,8 @@ layers:
   - K
   - L
   - ;
-  - {t: '''', h: Ctrl}
-  - {t: '-', h: Alt}
+  - ''''
+  - CAPSLOCK
   - Z
   - X
   - C
@@ -36,12 +36,12 @@ layers:
   - ','
   - .
   - /
-  - {t: \, h: Alt}
+  - ']'
   - {t: ↹, h: NUM}
-  - {t: ␣, h: Shift}
-  - {t: ENTER, h: SYM}
-  - {t: ESCAPE, h: NUM}
-  - {t: ⌫, h: Shift}
+  - SYM
+  - ␣
+  - ␣
+  - {t: ⌫, h: SYM}
   - {t: ⌦, h: NUM}
   SYM:
   - {t: F1, h: Gui}
@@ -81,8 +81,8 @@ layers:
   - '0'
   - Alt
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -167,8 +167,8 @@ layers:
   - ''
   - Reset
   - {type: held}
-  - ''
   - {type: held}
+  - {t: ▽, type: trans}
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
