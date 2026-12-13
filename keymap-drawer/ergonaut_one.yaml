@@ -14,16 +14,16 @@ layers:
   - P
   - '['
   - ↹
-  - A
-  - S
-  - D
-  - F
+  - {t: A, h: LEFT SHIFT}
+  - {t: S, h: LEFT CONTROL}
+  - {t: D, h: LEFT ALT}
+  - {t: F, h: LEFT COMMAND}
   - G
   - H
-  - J
-  - K
-  - L
-  - ;
+  - {t: J, h: RIGHT COMMAND}
+  - {t: K, h: RIGHT ALT}
+  - {t: L, h: RIGHT CONTROL}
+  - {t: ;, h: RIGHT SHIFT}
   - ''''
   - CAPSLOCK
   - Z
