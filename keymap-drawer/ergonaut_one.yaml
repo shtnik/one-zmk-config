@@ -37,12 +37,12 @@ layers:
   - .
   - /
   - ']'
-  - {t: ↹, h: NUM}
+  - NUM
   - SYM
   - ␣
   - ENTER
   - {t: ⌫, h: SYM}
-  - {t: ⌦, h: NUM}
+  - right_thumb
   SYM:
   - Ctl+Gui+Q
   - '1'
@@ -166,12 +166,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   fbtn:
   - F1
   - F2
