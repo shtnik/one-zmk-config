@@ -100,7 +100,7 @@ layers:
   - )
   - {t: ▽, type: trans}
   - MUTE
-  - VOLUME UP
+  - VOLUME DOWN
   - VOLUME UP
   - PREVIOUS
   - PLAY PAUSE
